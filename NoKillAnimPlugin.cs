@@ -5,12 +5,12 @@ using HarmonyLib;
 
 namespace NoKillAnim;
 
-[BepInPlugin("com.myfirstmod.nokillanim", "No Kill Animation", "1.0.0")]
+[BepInPlugin("com.jboxsys.nokillanim", "No Kill Animation", "1.0.0")]
 public class NoKillAnimPlugin : BasePlugin
 {
     public override void Load()
     {
-        var harmony = new Harmony("com.myfirstmod.nokillanim");
+        var harmony = new Harmony("com.jboxsys.nokillanim");
         harmony.PatchAll();
     }
 }
